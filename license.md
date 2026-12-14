@@ -168,7 +168,7 @@ footprint first.
 
 ---
 
-*object-remover-engine · Updated 2026-12-13 · Shared under the MIT License*
+*object-remover-engine · Updated 2026-12-14 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-13*
+*Last updated: 2026-12-14*
